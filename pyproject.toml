@@ -1,0 +1,15 @@
+[project]
+name = "ai-mastodon"
+version = "0.1.0"
+description = "MVP for posting to Mastodon and collecting analytics"
+authors = [{ name = "ai-mastodon" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["ai_mastodon"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
